@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "Velvet NFC",
+    "slug": "velvet-nfc",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#020308"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "NFCReaderUsageDescription": "نستخدم NFC لنسخ بطاقتك الرقمية على بطاقاتك المادية."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#020308"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "NFC"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-secure-store",
+      [
+        "react-native-nfc-manager",
+        {
+          "nfcPermission": "انسخ بيانات بطاقتك إلى أي بطاقة NFC قريبة."
+        }
+      ]
+    ]
+  }
+}
